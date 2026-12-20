@@ -1,0 +1,386 @@
+{
+  "gear": {
+    "title": "Gear plugins",
+    "file": "gear.sh",
+    "plugins": [
+      {
+        "slug": "gear-tube",
+        "name": "Gear Tube",
+        "installedName": "Gear Tube",
+        "version": "0.1.4",
+        "url": "https://github.com/barak007/brk-audio/releases/download/gear-tube-v0.1.4/install.sh",
+        "sha256": "33d05434fcce540c613c7de81297b918605d3a90b2e51060096a1d3b9e818e7f",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "gear-comp",
+        "name": "Gear Comp",
+        "installedName": "Gear Comp",
+        "version": "0.1.4",
+        "url": "https://github.com/barak007/brk-audio/releases/download/gear-comp-v0.1.4/install.sh",
+        "sha256": "f00104f7e85ff51a2d2e7a484a8c9bed7c380cecb88028abccaf94119269222c",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "gear-exciter",
+        "name": "Gear Exciter",
+        "installedName": "Gear Exciter",
+        "version": "0.1.4",
+        "url": "https://github.com/barak007/brk-audio/releases/download/gear-exciter-v0.1.4/install.sh",
+        "sha256": "453545fb92491aeab24034898c7575d66a826f614adf4b03db6e125e29af712d",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ]
+  },
+  "clones": {
+    "title": "Digital clones",
+    "file": "clones.sh",
+    "plugins": [
+      {
+        "slug": "tine73",
+        "name": "BRK - Tine 73",
+        "installedName": "BRK - Tine 73",
+        "version": "0.5.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/tine73-v0.5.2/install.sh",
+        "sha256": "6b419f31adf73195f6b7fbe9550b0960079130ae0611742e0a64d5358b9430aa",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "brk-303",
+        "name": "BRK 3-03",
+        "installedName": "BRK 3-03",
+        "version": "0.2.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/brk-303-v0.2.2/install.sh",
+        "sha256": "d86188c2527f2695e7875c58ae488c4bb91f6282766e93553c2adc4fa83d33d5",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ]
+  },
+  "brk": {
+    "title": "BRK plugins",
+    "file": "brk.sh",
+    "plugins": [
+      {
+        "slug": "sub-lattice",
+        "name": "BRK - Sub Lattice",
+        "installedName": "BRK - Sub Lattice",
+        "version": "1.7.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/sub-lattice-v1.7.1/install.sh",
+        "sha256": "aff0e29f73d98539b5a9da2bccae49768f7a8e4b669c8be8d74a0774d10dcce2",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "autoloop",
+        "name": "BRK - Autoloop",
+        "installedName": "BRK - Autoloop",
+        "version": "1.3.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/autoloop-v1.3.2/install.sh",
+        "sha256": "f378cb4b73bec13c9d307503d0564b8134042eeae6144083faeeb7b62e8e6c88",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "feedline",
+        "name": "BRK - Feedline",
+        "installedName": "BRK - Feedline",
+        "version": "1.6.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/feedline-v1.6.1/install.sh",
+        "sha256": "999869a2becaa1bef37a7f45a0d501d955e16bd8993f97cea325a18bca695393",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "good-kick",
+        "name": "BRK - Good Kick",
+        "installedName": "BRK - Good Kick",
+        "version": "1.4.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/good-kick-v1.4.2/install.sh",
+        "sha256": "9ae975314cbb1749633e31757f776f52d3ec8bf9ff198b3899cf1489dd9c5349",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "rampa",
+        "name": "BRK - Rampa",
+        "installedName": "BRK - Rampa",
+        "version": "1.3.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/rampa-v1.3.2/install.sh",
+        "sha256": "af857b81e81a57e12613b8ce500fb67f032b827f86060dfcba6c2930fc34a67d",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "zero-clip",
+        "name": "BRK - Zero Clip",
+        "installedName": "BRK - Zero Clip",
+        "version": "1.3.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/zero-clip-v1.3.1/install.sh",
+        "sha256": "d461dfb96bd0bd0453b2d356011a7006617c81c17776bf0ec74b635dd9389741",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "sonoscopeia",
+        "name": "BRK - Sonoscopeia",
+        "installedName": "BRK - Sonoscopeia",
+        "version": "1.1.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/sonoscopeia-v1.1.1/install.sh",
+        "sha256": "8c9ae481068579017cf83911ee744fc071aaa772cd85eeeafb648ecd32365610",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "hatch",
+        "name": "BRK - Hatch",
+        "installedName": "BRK - Hatch",
+        "version": "1.2.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/hatch-v1.2.1/install.sh",
+        "sha256": "b9d8e2399a129feafafc213c315e657380f0e480f8e6755d97949b8e308de488",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "palmas",
+        "name": "BRK - Palmas",
+        "installedName": "BRK - Palmas",
+        "version": "0.1.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/palmas-v0.1.1/install.sh",
+        "sha256": "3448c84eded30e1d559134ad1c00e2d3a67088ddf3bd8b887be1ea7980409db8",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "sinabank",
+        "name": "BRK - Sinabank",
+        "installedName": "BRK - Sinabank",
+        "version": "0.1.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/sinabank-v0.1.1/install.sh",
+        "sha256": "232635339339f36b842b9f013ff745d5fc77636d46c5693831a4db45d3d24e9e",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ]
+  },
+  "all": {
+    "title": "Everything",
+    "file": "all.sh",
+    "plugins": [
+      {
+        "slug": "sub-lattice",
+        "name": "BRK - Sub Lattice",
+        "installedName": "BRK - Sub Lattice",
+        "version": "1.7.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/sub-lattice-v1.7.1/install.sh",
+        "sha256": "aff0e29f73d98539b5a9da2bccae49768f7a8e4b669c8be8d74a0774d10dcce2",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "autoloop",
+        "name": "BRK - Autoloop",
+        "installedName": "BRK - Autoloop",
+        "version": "1.3.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/autoloop-v1.3.2/install.sh",
+        "sha256": "f378cb4b73bec13c9d307503d0564b8134042eeae6144083faeeb7b62e8e6c88",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "feedline",
+        "name": "BRK - Feedline",
+        "installedName": "BRK - Feedline",
+        "version": "1.6.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/feedline-v1.6.1/install.sh",
+        "sha256": "999869a2becaa1bef37a7f45a0d501d955e16bd8993f97cea325a18bca695393",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "good-kick",
+        "name": "BRK - Good Kick",
+        "installedName": "BRK - Good Kick",
+        "version": "1.4.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/good-kick-v1.4.2/install.sh",
+        "sha256": "9ae975314cbb1749633e31757f776f52d3ec8bf9ff198b3899cf1489dd9c5349",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "rampa",
+        "name": "BRK - Rampa",
+        "installedName": "BRK - Rampa",
+        "version": "1.3.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/rampa-v1.3.2/install.sh",
+        "sha256": "af857b81e81a57e12613b8ce500fb67f032b827f86060dfcba6c2930fc34a67d",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "zero-clip",
+        "name": "BRK - Zero Clip",
+        "installedName": "BRK - Zero Clip",
+        "version": "1.3.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/zero-clip-v1.3.1/install.sh",
+        "sha256": "d461dfb96bd0bd0453b2d356011a7006617c81c17776bf0ec74b635dd9389741",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "sonoscopeia",
+        "name": "BRK - Sonoscopeia",
+        "installedName": "BRK - Sonoscopeia",
+        "version": "1.1.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/sonoscopeia-v1.1.1/install.sh",
+        "sha256": "8c9ae481068579017cf83911ee744fc071aaa772cd85eeeafb648ecd32365610",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "hatch",
+        "name": "BRK - Hatch",
+        "installedName": "BRK - Hatch",
+        "version": "1.2.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/hatch-v1.2.1/install.sh",
+        "sha256": "b9d8e2399a129feafafc213c315e657380f0e480f8e6755d97949b8e308de488",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "gear-tube",
+        "name": "Gear Tube",
+        "installedName": "Gear Tube",
+        "version": "0.1.4",
+        "url": "https://github.com/barak007/brk-audio/releases/download/gear-tube-v0.1.4/install.sh",
+        "sha256": "33d05434fcce540c613c7de81297b918605d3a90b2e51060096a1d3b9e818e7f",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "gear-comp",
+        "name": "Gear Comp",
+        "installedName": "Gear Comp",
+        "version": "0.1.4",
+        "url": "https://github.com/barak007/brk-audio/releases/download/gear-comp-v0.1.4/install.sh",
+        "sha256": "f00104f7e85ff51a2d2e7a484a8c9bed7c380cecb88028abccaf94119269222c",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "gear-exciter",
+        "name": "Gear Exciter",
+        "installedName": "Gear Exciter",
+        "version": "0.1.4",
+        "url": "https://github.com/barak007/brk-audio/releases/download/gear-exciter-v0.1.4/install.sh",
+        "sha256": "453545fb92491aeab24034898c7575d66a826f614adf4b03db6e125e29af712d",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "tine73",
+        "name": "BRK - Tine 73",
+        "installedName": "BRK - Tine 73",
+        "version": "0.5.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/tine73-v0.5.2/install.sh",
+        "sha256": "6b419f31adf73195f6b7fbe9550b0960079130ae0611742e0a64d5358b9430aa",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "brk-303",
+        "name": "BRK 3-03",
+        "installedName": "BRK 3-03",
+        "version": "0.2.2",
+        "url": "https://github.com/barak007/brk-audio/releases/download/brk-303-v0.2.2/install.sh",
+        "sha256": "d86188c2527f2695e7875c58ae488c4bb91f6282766e93553c2adc4fa83d33d5",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "palmas",
+        "name": "BRK - Palmas",
+        "installedName": "BRK - Palmas",
+        "version": "0.1.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/palmas-v0.1.1/install.sh",
+        "sha256": "3448c84eded30e1d559134ad1c00e2d3a67088ddf3bd8b887be1ea7980409db8",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      },
+      {
+        "slug": "sinabank",
+        "name": "BRK - Sinabank",
+        "installedName": "BRK - Sinabank",
+        "version": "0.1.1",
+        "url": "https://github.com/barak007/brk-audio/releases/download/sinabank-v0.1.1/install.sh",
+        "sha256": "232635339339f36b842b9f013ff745d5fc77636d46c5693831a4db45d3d24e9e",
+        "linux": [
+          "x86_64",
+          "arm64"
+        ]
+      }
+    ]
+  }
+}
